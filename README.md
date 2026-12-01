@@ -305,7 +305,7 @@
     </td>
     <td width="50%" valign="top" align="center">
       <h3>🏢 Kenya Shipyards Limited Website</h3>
-   <a href="https://ksl-website.vercel.app/">
+   <a href="#">
         <img src="https://media.giphy.com/media/2PB3J357euLKfkrnAy/giphy-downsized-medium.gif" width="90%" alt="Company website" style="border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.2);" />
       </a>
       <p>
@@ -313,10 +313,6 @@
         <br/><br/>
         <strong>Tech Stack:</strong> HTML · CSS · JavaScript
       </p>
-      <br/>
-      <a href="https://ksl-website.vercel.app/">
-        <img src="https://img.shields.io/badge/LIVE_DEMO-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-      </a>
     </td>
   </tr>
   <tr>
@@ -346,8 +342,8 @@
     </a>
   </td>
   <td width="50%" valign="top" align="center">
-    <h3>🩺 Wren · Health Tracker Dashboard</h3>
-    <a href="https://dashboardv1-ashen.vercel.app/">
+    <h3>🩺 Health Tracker Dashboard</h3>
+    <a href="https://healthdashboard-smoky.vercel.app/">
       <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnEwMjlnMGJkeTBzc3VtdTNjaHp2ZTN6aXY5eTJyaXFlbGdocHI1byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/OKmZEnJHbOd9TE1LHy/giphy.gif" width="90%" alt="Wren health tracker dashboard" style="border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.2);" />
     </a>
     <p>
@@ -359,7 +355,7 @@
       <img src="https://img.shields.io/badge/🔒_Private_Repo-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white"/>
     </a>
     <br/>
-    <a href="https://dashboardv1-ashen.vercel.app/">
+    <a href="https://healthdashboard-smoky.vercel.app/">
       <img src="https://img.shields.io/badge/LIVE_DEMO-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
     </a>
   </td>
@@ -368,7 +364,7 @@
     <td width="50%" valign="top" align="center">
       <h3>🛍️ E-Commerce Admin Dashboard</h3>
       <a href="https://dashboardv2-ruddy.vercel.app/">
-        <img src="https://placehold.co/1200x675/efefef/111111?text=E-Commerce+Admin+Dashboard" width="90%" alt="E-Commerce admin dashboard demo" style="border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.2);" />
+        <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTc5ZW4xZWI1MWdlNmc1djhwdGl2MjFjd2d4cGs3am5zdHUzZjYwbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Led04Su3qIVc1cgELm/giphy.gif" width="90%" alt="E-Commerce admin dashboard demo" style="border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.2);" />
       </a>
       <p>
         Admin desk for e-commerce operations: orders, product catalogue, customers, payments views,
@@ -377,7 +373,7 @@
         <strong>Tech Stack:</strong> React · TypeScript · Vite · React Router
       </p>
       <a href="https://github.com/harry934/Dashboardv2">
-        <img src="https://img.shields.io/badge/📁_Repo-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white"/>
+        <img src="https://img.shields.io/badge/🔒_Private_Repo-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white"/>
       </a>
       <br/>
       <a href="https://dashboardv2-ruddy.vercel.app/">
