@@ -384,7 +384,26 @@
         <img src="https://img.shields.io/badge/LIVE_DEMO-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
       </a>
     </td>
-    <td width="50%" valign="top" align="center"></td>
+    <td width="50%" valign="top" align="center">
+      <h3>⏱️ Tiyo 2.0 · Studio Dashboard</h3>
+      <!-- Replace src below with your Tiyo 2.0 Giphy URL when ready -->
+      <a href="https://tiyo20.vercel.app/">
+        <img src="https://placehold.co/1200x675/eeeeea/131412?text=Tiyo+2.0+%C2%B7+replace+with+Giphy" width="90%" alt="Tiyo 2.0 studio dashboard demo" style="border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.2);" />
+      </a>
+      <p>
+        <strong>Tiyo 2.0</strong> is a studio hours and tasks workspace inspired by Pulso: liquid sidebar navigation,
+        home widgets you can add or remove, projects board, calendar, team, stats, and GSAP page motion.
+        <br/><br/>
+        <strong>Tech Stack:</strong> React · TypeScript · Vite · GSAP · React Router
+      </p>
+      <a href="https://github.com/harry934/Tiyo-2.0">
+        <img src="https://img.shields.io/badge/📁_Repo-GitHub-24292e?style=for-the-badge&logo=github&logoColor=white"/>
+      </a>
+      <br/>
+      <a href="https://tiyo20.vercel.app/">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+      </a>
+    </td>
   </tr>
 
 </table>
