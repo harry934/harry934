@@ -381,13 +381,13 @@
       </a>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3>⏱️ Tiyo 2.0 · Studio Dashboard</h3>
+      <h3>⏱️ Studio Dashboard</h3>
       <a href="https://tiyo20.vercel.app/">
         <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzJqejFydWdiNXZ6ZGpydHI2eW5hc2Q3NDd4ZTFwajlyMmkwMzY4ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nwuAfYIjqesqLzYfV5/giphy.gif" width="90%" alt="Tiyo 2.0 studio dashboard demo" style="border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.2);" />
       </a>
       <p>
-        <strong>Tiyo 2.0</strong> is a studio dashboard web app for creative teams: track hours, tasks,
-        projects, calendar, team workload, and messages — with a liquid sidebar, home widgets, and smooth GSAP motion.
+        This is a studio dashboard web app for creative teams: track hours, tasks,
+        projects, calendar, team workload, and messages with a liquid sidebar, home widgets, and smooth GSAP motion.
         <br/><br/>
         <strong>Tech Stack:</strong> React · TypeScript · Vite · GSAP · React Router
       </p>
